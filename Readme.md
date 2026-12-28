@@ -11,7 +11,7 @@
 
 
 
-![Result](image6.3.png)
+
 
 
 
